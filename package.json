@@ -41,26 +41,26 @@
   "dependencies": {
     "@kud/cli-update": "0.1.0",
     "@kud/duux": "0.7.0",
-    "@kud/ink-ui": "0.44.1",
-    "chalk": "6.0.0",
-    "commander": "15.0.0",
+    "@kud/ink-ui": "0.50.1",
+    "chalk": "6.0.1",
+    "commander": "15.1.0",
     "ink": "8.0.0",
     "ink-spinner": "5.0.0",
-    "inquirer": "14.0.2",
-    "ora": "9.4.1",
+    "inquirer": "16.0.2",
+    "ora": "10.0.0",
     "react": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "26.1.2",
-    "@types/react": "19.3.0",
-    "tsup": "8.5.1",
-    "tsx": "4.23.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "tsup": "9.0.0",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   },
   "overrides": {
     "esbuild": "0.28.1"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.22.2"
   }
 }
