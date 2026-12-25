@@ -62,7 +62,7 @@ const discover = async (
       : await inquirer
           .prompt<{ id: number }>([
             {
-              type: "list",
+              type: "select",
               name: "id",
               message: "Which fan do you want to use?",
               choices: result.devices.map((device) => ({
