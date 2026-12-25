@@ -71,7 +71,7 @@ const switchDevice = async (target?: string): Promise<void> => {
 
   const { id } = await inquirer.prompt<{ id: number }>([
     {
-      type: "list",
+      type: "select",
       name: "id",
       message: "Switch to which fan?",
       default: current?.id,
