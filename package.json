@@ -31,8 +31,8 @@
   "scripts": {
     "dev": "NODE_ENV=development tsx src/index.ts",
     "dev:discover": "NODE_ENV=development tsx src/index.ts discover",
-    "build": "tsup src/index.ts --format esm --dts",
-    "build:watch": "tsup src/index.ts --format esm --dts --watch",
+    "build": "tsup src/index.ts --format esm",
+    "build:watch": "tsup src/index.ts --format esm --watch",
     "clean": "rm -rf dist",
     "typecheck": "tsc --noEmit",
     "link": "npm run build && npm link",
@@ -55,7 +55,7 @@
     "@types/react": "19.3.4",
     "tsup": "9.0.0",
     "tsx": "4.23.16",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "overrides": {
     "esbuild": "0.28.1"
